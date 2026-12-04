@@ -1,6 +1,6 @@
 {
   "imports": {
-    "@tijs/oauth-client-deno": "npm:@tijs/oauth-client-deno@5.1.0",
+    "@tijs/oauth-client-deno": "npm:@tijs/oauth-client-deno@5.2.3",
     "@tijs/atproto-sessions": "npm:@tijs/atproto-sessions@2.1.0",
     "@tijs/atproto-storage": "npm:@tijs/atproto-storage@1.1.0",
     "@atproto/syntax": "npm:@atproto/syntax@0.3.0",

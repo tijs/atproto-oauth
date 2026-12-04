@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.10.4] - 2026-12-04
+
+### Fixed
+
+- Update the OAuth client to 5.2.3 so login works with servers that require DPoP
+  proofs during pushed authorization requests.
+
 ## [2.10.3] - 2026-05-08
 
 ### Changed

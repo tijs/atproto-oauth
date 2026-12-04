@@ -1,0 +1,78 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@panva/jose@6.1.0": "6.1.0",
+    "jsr:@std/assert@1.0.16": "1.0.16",
+    "jsr:@std/internal@^1.0.12": "1.0.14",
+    "jsr:@tijs/atproto-sessions@2.1.0": "2.1.0",
+    "jsr:@tijs/atproto-storage@1.2.0": "1.2.0",
+    "jsr:@tijs/oauth-client-deno@5.2.3": "5.2.3",
+    "npm:@atproto/syntax@0.3.0": "0.3.0",
+    "npm:@atproto/syntax@0.4.0": "0.4.0",
+    "npm:iron-session@8.0.4": "8.0.4"
+  },
+  "jsr": {
+    "@panva/jose@6.1.0": {
+      "integrity": "9ecffef33d822f4326341ace652bf30eef30d4dc9f7134faf7901e5480c2e761"
+    },
+    "@std/assert@1.0.16": {
+      "integrity": "6a7272ed1eaa77defe76e5ff63ca705d9c495077e2d5fd0126d2b53fc5bd6532",
+      "dependencies": [
+        "jsr:@std/internal"
+      ]
+    },
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
+    },
+    "@tijs/atproto-sessions@2.1.0": {
+      "integrity": "5b8779ca7af76e3825c515d7483bbda6982b0ab656e3670566da6eb9d39aef59",
+      "dependencies": [
+        "npm:iron-session"
+      ]
+    },
+    "@tijs/atproto-storage@1.2.0": {
+      "integrity": "481f9119de2c80eaee9e5b529d39454cb961f8a236e2ba39fe8ee7ca99458081"
+    },
+    "@tijs/oauth-client-deno@5.2.3": {
+      "integrity": "c933af010461f867548cfc79c27a90383ff50b4b38c9d0f6c02ce1ea996497fe",
+      "dependencies": [
+        "jsr:@panva/jose",
+        "npm:@atproto/syntax@0.4.0"
+      ]
+    }
+  },
+  "npm": {
+    "@atproto/syntax@0.3.0": {
+      "integrity": "sha512-Weq0ZBxffGHDXHl9U7BQc2BFJi/e23AL+k+i5+D9hUq/bzT4yjGsrCejkjq0xt82xXDjmhhvQSZ0LqxyZ5woxA=="
+    },
+    "@atproto/syntax@0.4.0": {
+      "integrity": "sha512-b9y5ceHS8YKOfP3mdKmwAx5yVj9294UN7FG2XzP6V5aKUdFazEYRnR9m5n5ZQFKa3GNvz7de9guZCJ/sUTcOAA=="
+    },
+    "cookie@0.7.2": {
+      "integrity": "sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w=="
+    },
+    "iron-session@8.0.4": {
+      "integrity": "sha512-9ivNnaKOd08osD0lJ3i6If23GFS2LsxyMU8Gf/uBUEgm8/8CC1hrrCHFDpMo3IFbpBgwoo/eairRsaD3c5itxA==",
+      "dependencies": [
+        "cookie",
+        "iron-webcrypto",
+        "uncrypto"
+      ]
+    },
+    "iron-webcrypto@1.2.1": {
+      "integrity": "sha512-feOM6FaSr6rEABp/eDfVseKyTMDt+KGpeB35SkVn9Tyn0CqvVsY3EwI0v5i8nMHyJnzCIQf7nsy3p41TPkJZhg=="
+    },
+    "uncrypto@0.1.3": {
+      "integrity": "sha512-Ql87qFHB3s/De2ClA9e0gsnS6zXG27SkTiSJwjCc9MebbfapQfuPzumMIUMi38ezPZVNFcHI9sUIepeQfw8J8Q=="
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/assert@1.0.16",
+      "jsr:@tijs/atproto-sessions@2.1.0",
+      "jsr:@tijs/atproto-storage@1.2.0",
+      "jsr:@tijs/oauth-client-deno@5.2.3",
+      "npm:@atproto/syntax@0.3.0"
+    ]
+  }
+}
