@@ -1,43 +1,94 @@
 {
   "version": "5",
   "specifiers": {
+    "jsr:@david/code-block-writer@^13.0.3": "13.0.3",
+    "jsr:@deno/dnt@0.42.3": "0.42.3",
     "jsr:@panva/jose@6.1.0": "6.1.0",
     "jsr:@std/assert@1.0.16": "1.0.16",
+    "jsr:@std/fmt@1": "1.0.10",
+    "jsr:@std/fs@1": "1.0.24",
     "jsr:@std/internal@^1.0.12": "1.0.14",
-    "jsr:@tijs/atproto-sessions@2.1.0": "2.1.0",
-    "jsr:@tijs/atproto-storage@1.2.0": "1.2.0",
+    "jsr:@std/internal@^1.0.14": "1.0.14",
+    "jsr:@std/path@1": "1.1.6",
+    "jsr:@std/path@^1.1.5": "1.1.6",
+    "jsr:@tijs/atproto-sessions@2.2.1": "2.2.1",
+    "jsr:@tijs/atproto-storage@1.3.2": "1.3.2",
     "jsr:@tijs/oauth-client-deno@5.2.3": "5.2.3",
+    "jsr:@ts-morph/bootstrap@0.27": "0.27.0",
+    "jsr:@ts-morph/common@0.27": "0.27.0",
     "npm:@atproto/syntax@0.3.0": "0.3.0",
     "npm:@atproto/syntax@0.4.0": "0.4.0",
     "npm:iron-session@8.0.4": "8.0.4"
   },
   "jsr": {
+    "@david/code-block-writer@13.0.3": {
+      "integrity": "f98c77d320f5957899a61bfb7a9bead7c6d83ad1515daee92dbacc861e13bb7f"
+    },
+    "@deno/dnt@0.42.3": {
+      "integrity": "62a917a0492f3c8af002dce90605bb0d41f7d29debc06aca40dba72ab65d8ae3",
+      "dependencies": [
+        "jsr:@david/code-block-writer",
+        "jsr:@std/fmt",
+        "jsr:@std/fs",
+        "jsr:@std/path@1",
+        "jsr:@ts-morph/bootstrap"
+      ]
+    },
     "@panva/jose@6.1.0": {
       "integrity": "9ecffef33d822f4326341ace652bf30eef30d4dc9f7134faf7901e5480c2e761"
     },
     "@std/assert@1.0.16": {
       "integrity": "6a7272ed1eaa77defe76e5ff63ca705d9c495077e2d5fd0126d2b53fc5bd6532",
       "dependencies": [
-        "jsr:@std/internal"
+        "jsr:@std/internal@^1.0.12"
+      ]
+    },
+    "@std/fmt@1.0.10": {
+      "integrity": "90dfba288802ac6de82fb31d0917eb9e4450b9925b954d5e51fc29ac07419db5"
+    },
+    "@std/fs@1.0.24": {
+      "integrity": "f3061b45b81673a2bece689da041df32d174be064c89eb6397fb5718d3fb7877",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.14",
+        "jsr:@std/path@^1.1.5"
       ]
     },
     "@std/internal@1.0.14": {
       "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
     },
-    "@tijs/atproto-sessions@2.1.0": {
-      "integrity": "5b8779ca7af76e3825c515d7483bbda6982b0ab656e3670566da6eb9d39aef59",
+    "@std/path@1.1.6": {
+      "integrity": "c68485c2a4dfbb5ae3cc74fae4e8c4e5d874cf8a8ed12927917235c758b46cbe",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.14"
+      ]
+    },
+    "@tijs/atproto-sessions@2.2.1": {
+      "integrity": "87eb8ef38df77801dd99cf250ae7f3764cfedf53727728b99001b32be17c4b0d",
       "dependencies": [
         "npm:iron-session"
       ]
     },
-    "@tijs/atproto-storage@1.2.0": {
-      "integrity": "481f9119de2c80eaee9e5b529d39454cb961f8a236e2ba39fe8ee7ca99458081"
+    "@tijs/atproto-storage@1.3.2": {
+      "integrity": "34b42a54b3070b8b846055232e876be888e7175beebd658b5cb50cf5edbf0ae4"
     },
     "@tijs/oauth-client-deno@5.2.3": {
       "integrity": "c933af010461f867548cfc79c27a90383ff50b4b38c9d0f6c02ce1ea996497fe",
       "dependencies": [
         "jsr:@panva/jose",
         "npm:@atproto/syntax@0.4.0"
+      ]
+    },
+    "@ts-morph/bootstrap@0.27.0": {
+      "integrity": "b8d7bc8f7942ce853dde4161b28f9aa96769cef3d8eebafb379a81800b9e2448",
+      "dependencies": [
+        "jsr:@ts-morph/common"
+      ]
+    },
+    "@ts-morph/common@0.27.0": {
+      "integrity": "c7b73592d78ce8479b356fd4f3d6ec3c460d77753a8680ff196effea7a939052",
+      "dependencies": [
+        "jsr:@std/fs",
+        "jsr:@std/path@1"
       ]
     }
   },
@@ -69,8 +120,8 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/assert@1.0.16",
-      "jsr:@tijs/atproto-sessions@2.1.0",
-      "jsr:@tijs/atproto-storage@1.2.0",
+      "jsr:@tijs/atproto-sessions@2.2.1",
+      "jsr:@tijs/atproto-storage@1.3.2",
       "jsr:@tijs/oauth-client-deno@5.2.3",
       "npm:@atproto/syntax@0.3.0"
     ]

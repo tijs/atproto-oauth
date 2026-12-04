@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.10.5] - 2026-12-04
+
+### Changed
+
+- Align the JSR and npm dependencies on atproto-sessions 2.2.1 and
+  atproto-storage 1.3.2.
+
 ## [2.10.4] - 2026-12-04
 
 ### Fixed
